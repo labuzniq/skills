@@ -1,0 +1,14 @@
+{
+  "name": "labuzniq",
+  "owner": {
+    "name": "labuzniq"
+  },
+  "description": "Agent skills for Claude Code, Codex and GitHub Copilot CLI.",
+  "plugins": [
+    {
+      "name": "labuzniq-skills",
+      "source": "./plugins/labuzniq-skills",
+      "description": "labuzniq's agent skills for writing better code."
+    }
+  ]
+}

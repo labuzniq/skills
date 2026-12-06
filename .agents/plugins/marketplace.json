@@ -1,0 +1,20 @@
+{
+  "name": "labuzniq",
+  "plugins": [
+    {
+      "name": "labuzniq-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/labuzniq-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL",
+        "products": [
+          "CODEX"
+        ]
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
