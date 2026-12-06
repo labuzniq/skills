@@ -1,9 +1,0 @@
-{
-  "name": "lean-code",
-  "version": "1.0.0",
-  "description": "Write minimal, professional code: single source of truth for config, no unrequested fallbacks or logic, no redundant comments.",
-  "author": {
-    "name": "labuzniq"
-  },
-  "repository": "https://github.com/labuzniq/skills"
-}

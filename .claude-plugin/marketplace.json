@@ -1,14 +1,14 @@
 {
-  "name": "labuzniq-skills",
+  "name": "labuzniq",
   "owner": {
     "name": "labuzniq"
   },
   "description": "Agent skills for Claude Code, Codex and GitHub Copilot CLI.",
   "plugins": [
     {
-      "name": "lean-code",
-      "source": "./plugins/lean-code",
-      "description": "Write minimal, professional code: single source of truth for config, no unrequested fallbacks or logic, no redundant comments."
+      "name": "labuzniq-skills",
+      "source": "./plugins/labuzniq-skills",
+      "description": "labuzniq's agent skills for writing better code."
     }
   ]
 }

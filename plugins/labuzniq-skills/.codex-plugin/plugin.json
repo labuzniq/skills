@@ -1,0 +1,19 @@
+{
+  "name": "labuzniq-skills",
+  "version": "1.0.0",
+  "description": "labuzniq's agent skills for writing better code.",
+  "author": {
+    "name": "labuzniq"
+  },
+  "repository": "https://github.com/labuzniq/skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "labuzniq-skills",
+    "shortDescription": "labuzniq's agent skills",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}
